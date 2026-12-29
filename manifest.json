@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "页边 · 微信读书热门划线",
+  "version": "0.1.0",
+  "description": "在微信读书阅读页查看本章热门划线、划线人数与可用的公开想法。非官方扩展。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://i.weread.qq.com/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_popup": "settings.html",
+    "default_title": "页边 · 连接微信读书"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://weread.qq.com/web/reader/*"
+      ],
+      "js": [
+        "page.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://weread.qq.com/web/reader/*"
+      ],
+      "js": [
+        "reader.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

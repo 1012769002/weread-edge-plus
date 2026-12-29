@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>页边 · 连接</title>
+<style>
+body{margin:0;width:310px;padding:22px;font:14px/1.65 "Microsoft YaHei",sans-serif;color:#193d3a;background:#f7faf8}
+h1{margin:0;font-size:22px}small,p{color:#536c69}p{font-size:13px}a{color:#086a60}input,button{font:inherit;box-sizing:border-box;border-radius:9px;border:1px solid #c8dad4;padding:9px}input{width:100%;margin:6px 0 12px}button{cursor:pointer;background:white;color:inherit}#save{background:#14584f;color:white;width:67%}#status{border-top:1px solid #d9e5df;margin-top:18px;padding-top:14px;font-size:13px}
+</style>
+<h1>页边 <small> / 微信读书</small></h1>
+<p>打开 <a href="https://weread.qq.com/r/weread-skills" target="_blank" rel="noopener noreferrer">微信读书官方 Skill 页 ↗</a> 获取 API Key。回到阅读页，再次打开本窗口粘贴。</p>
+<label>微信读书 API Key<input id="key" placeholder="wrk-…" type="password" autocomplete="off" spellcheck="false"></label>
+<button id="save">连接本次会话</button> <button id="clear">断开</button>
+<div id="status" role="status"></div>
+<p>密钥仅保存在扩展会话内存中，只发往微信读书官方接口。断开后请刷新已打开的阅读页以清空画面。</p>
+<script src="settings.js"></script></html>
